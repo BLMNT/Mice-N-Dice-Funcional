@@ -1,0 +1,264 @@
+/* 🧠 BASE */
+html,
+body {
+  height: 100%;
+  margin: 0;
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  font-weight: bold !important;
+}
+
+body {
+  background: #120d6d;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+/* 🔵 START */
+#start-screen {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: radial-gradient(circle at top, #6a4cff, #120d6d);
+}
+
+.start-card {
+  width: 90%;
+  max-width: 360px;
+
+  padding: 40px 30px;
+
+  border-radius: 24px;
+
+  text-align: center;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+}
+
+.start-card button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 16px;
+
+  background: #ffeb3b;
+  color: #1a1055;
+
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* 🎮 GAME */
+#game {
+  width: min(90vw, 420px);
+  height: min(90vh, 720px);
+
+  padding: 18px;
+
+  border-radius: 28px;
+
+  background: #4d31d7;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  text-align: center;
+}
+
+/* 🐭 HEADER */
+#game-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#top-mouse {
+  font-size: 44px;
+
+  animation: floatMouse 2s infinite ease-in-out;
+}
+
+.hp-bar {
+  margin-top: 6px;
+}
+
+@keyframes floatMouse {
+  0%,100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+/* 📦 EVENTO */
+#event-box {
+  margin: 14px 0;
+
+  padding: 16px;
+
+  border-radius: 16px;
+
+  background: rgba(0,0,0,0.25);
+}
+
+#event-image {
+  width: 120px;
+  height: auto;
+
+  margin: 10px auto;
+
+  display: none;
+
+  object-fit: contain;
+}
+
+/* 🎲 DADO */
+#dice-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 8px;
+}
+
+#dice {
+  font-size: 82px;
+
+  display: inline-block;
+}
+
+#dice.roll {
+  animation: diceRoll 0.9s ease;
+}
+
+@keyframes diceRoll {
+
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  25% {
+    transform: rotate(90deg) scale(1.2);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.35);
+  }
+
+  75% {
+    transform: rotate(270deg) scale(1.2);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+#dice-result {
+  min-height: 32px;
+
+  font-size: 30px;
+  font-weight: bold;
+
+  color: #ffeb3b;
+}
+
+/* ⚔️ BOTÕES */
+#buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  gap: 12px;
+}
+
+#buttons button {
+  flex: 1 1 45%;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 15px;
+
+  background: rgba(255,255,255,0.12);
+  color: white;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+#buttons button:hover {
+  background: #ffeb3b;
+  color: #1a1055;
+
+  transform: translateY(-3px);
+}
+
+/* 📜 PROGRESSO */
+#progress-box {
+  margin-top: 14px;
+
+  color: #ffeb3b;
+}
+
+/* 🏁 END */
+#end-screen {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: radial-gradient(circle at top, #6a4cff, #120d6d);
+}
+
+#end-card {
+  width: 90%;
+  max-width: 360px;
+
+  padding: 40px;
+
+  border-radius: 24px;
+
+  text-align: center;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+}
+
+#end-icon {
+  font-size: 80px;
+
+  margin-bottom: 10px;
+}
+
+#end-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  gap: 12px;
+}
